@@ -1,3 +1,5 @@
 {
-  "howmuchbody": { "min": "2.0.1" }
+  "howmuchbody": {
+    "min": "2.0.4"
+  }
 }
